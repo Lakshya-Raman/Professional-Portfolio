@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Lakshya Raman</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Lakshya <span>Raman</span></a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html" class="current">Portfolio</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <input class="filter-input" type="radio" name="filter" id="filter-all" checked>
+  <input class="filter-input" type="radio" name="filter" id="filter-womens">
+  <input class="filter-input" type="radio" name="filter" id="filter-cad">
+  <input class="filter-input" type="radio" name="filter" id="filter-comp">
+  <input class="filter-input" type="radio" name="filter" id="filter-web">
+
+  <input class="detail-input" type="radio" name="detail" id="detail-none" checked>
+  <input class="detail-input" type="radio" name="detail" id="detail-cup">
+  <input class="detail-input" type="radio" name="detail" id="detail-model">
+  <input class="detail-input" type="radio" name="detail" id="detail-clips">
+  <input class="detail-input" type="radio" name="detail" id="detail-fib">
+  <input class="detail-input" type="radio" name="detail" id="detail-dem">
+  <input class="detail-input" type="radio" name="detail" id="detail-apo">
+  <input class="detail-input" type="radio" name="detail" id="detail-flu">
+  <input class="detail-input" type="radio" name="detail" id="detail-pluto">
+
+  <div class="wrap">
+
+    <div class="page-head">
+      <h1>Portfolio</h1>
+      <p class="tagline">Selected projects</p>
+      <p class="section-intro">
+        Filter by category, then click any project to open it. Each one opens with the full
+        write-up, the skills involved, and the posters, code, and documents behind it.
+      </p>
+    </div>
+
+    <div class="filter-tabs">
+      <label for="filter-all">All</label>
+      <label for="filter-womens">Women&rsquo;s Health</label>
+      <label for="filter-cad">CAD &amp; Mechanical</label>
+      <label for="filter-comp">Computational &amp; Data</label>
+      <label for="filter-web">Web Design/Development</label>
+    </div>
+
+    <div class="card-grid">
+
+      <label class="card cat-womens cat-cad" for="detail-cup">
+        <img class="card-image" src="images/colpotomy-cup.png" alt="Redesigned colpotomy cup">
+        <div class="card-cats">
+          <span>Women&rsquo;s Health</span>
+          <span>CAD</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Adjustable-Rim Colpotomy Cup</p>
+        </div>
+      </label>
+      <label class="card cat-comp cat-web" for="detail-model">
+        <img class="card-image" src="images/chronocontain-logo.png" alt="ChronoContain logo">
+        <div class="card-cats">
+          <span>Computational</span>
+          <span>Web Design/Development</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">ChronoContain &mdash; iGEM 2026</p>
+        </div>
+      </label>
+      <label class="card cat-cad" for="detail-clips">
+        <img class="card-image" src="images/clips-final.png" alt="Community board clip mounted on a board">
+        <div class="card-cats">
+          <span>CAD</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Community Board Clips</p>
+        </div>
+      </label>
+      <label class="card cat-comp" for="detail-fib">
+        <img class="card-image" src="images/nb-fib-regression.png" alt="Depth vs % fibrotic pixels with linear fit">
+        <div class="card-cats">
+          <span>Computational</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Lung Fibrosis at Biopsy Depth</p>
+        </div>
+      </label>
+
+      <label class="card cat-comp" for="detail-dem">
+        <img class="card-image" src="images/nb-dem-onset-progression.png" alt="Age of symptom onset vs progression duration">
+        <div class="card-cats">
+          <span>Computational</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Age &amp; Sex in Dementia Progression</p>
+        </div>
+      </label>
+
+      <label class="card cat-comp" for="detail-apo">
+        <img class="card-image" src="images/nb-apo-pca.png" alt="PCA of lung tumors colored by apoptosis score">
+        <div class="card-cats">
+          <span>Computational</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Apoptosis Evasion in Lung Cancer</p>
+        </div>
+      </label>
+
+      <label class="card cat-comp" for="detail-flu">
+        <img class="card-image" src="images/nb-flu-infectious.png" alt="Estimated infectious population over time">
+        <div class="card-cats">
+          <span>Computational</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">SIR Model of the 2009 H1N1 Outbreak</p>
+        </div>
+      </label>
+
+      <label class="card cat-web" for="detail-pluto">
+        <img class="card-image" src="images/pluto-homepage.png" alt="Pluto's Builds website">
+        <div class="card-cats">
+          <span>Web Design/Development</span>
+        </div>
+        <div class="card-body">
+          <p class="card-title">Pluto&rsquo;s Builds</p>
+        </div>
+      </label>
+
+    </div>
+
+    <article class="detail" id="panel-cup">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-cup" id="cup-img1" checked>
+          <input type="radio" name="gal-cup" id="cup-img2">
+          <input type="radio" name="gal-cup" id="cup-img3">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/colpotomy-cup.png" alt="Redesigned colpotomy cup"><span class="slide-count">1 / 3</span></figure>
+              <figure class="slide"><img src="images/colpotomy-cup-2.png" alt="Redesigned colpotomy cup, alternate angle"><span class="slide-count">2 / 3</span></figure>
+              <figure class="slide"><img src="images/colpotomy-cup-poster.png" alt="Presentation poster featuring performance results"><span class="slide-count">3 / 3</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="cup-img3" aria-label="Previous image">&lsaquo;</label><label for="cup-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="cup-img1" aria-label="Previous image">&lsaquo;</label><label for="cup-img3" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="cup-img2" aria-label="Previous image">&lsaquo;</label><label for="cup-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">The adjustable-rim cup at full size, with three legs holding tissue tension against the fornix.</p>
+            <p class="slide-caption">The rim contracted on its sliding joint, the state it is inserted in.</p>
+            <p class="slide-caption">Project poster, with the performance results and FEA.</p>
+          </div>
+          <div class="dots">
+            <label for="cup-img1" aria-label="Image 1"></label>
+            <label for="cup-img2" aria-label="Image 2"></label>
+            <label for="cup-img3" aria-label="Image 3"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Adjustable-Rim Colpotomy Cup</h3>
+          <p>
+            Hysterectomy is one of the most common surgeries in the United States, with roughly
+            600,000 performed each year, and about 65% are now done
+            laparoscopically or robotically (minimally invasive). Before any cuts are made, the surgeon inserts a colpotomy
+            cup through the vaginal canal to sit around the cervix, constraining it and defining where
+            to cut. The cup comes in fixed sizes, but patients getting hysterectomies often have
+            fibroids or collapsed vaginal canals that make it hard to insert, and that struggle burns
+            operating-room time in a step that already accounts for about 18% of the procedure.
+          </p>
+          <p>
+            Our team&rsquo;s answer was a collapsible ring. The cup has to be wide enough to seat flush
+            around a 3&ndash;4&nbsp;cm cervix but narrow enough to pass through a constrained canal, so
+            the rim contracts on a self-locking sliding joint during insertion and expands back to full
+            size once it is in position and released from the uterine manipulator. I was the primary CAD
+            designer on the ring mechanism, iterating in Fusion until the rim collapsed and re-expanded
+            reliably, then building the cup bodies around it. The approach also opens a path to a
+            universal cup that locks at each of the standard sizes, paired with a custom uterine
+            manipulator built for it.
+          </p>
+          <p class="cad-label">Live CAD</p>
+          <div class="cad-links">
+            <a href="https://a360.co/4k9kZP4">Final cup design</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>CAD (Fusion 360)</li>
+            <li>Design iteration</li>
+            <li>3D printing</li>
+            <li>Engineering drawings & dimensioning</li>
+            <li>Material selection by strength/flexibility</li>
+            <li>Clinician collaboration &amp; stakeholder needs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="materials-label">Supporting materials</p>
+      <div class="materials">
+        <a class="material" href="files/colpotomy-cup-poster.pdf">
+          <span class="material-type">PDF</span>
+          <span>Project poster</span>
+        </a>
+        <a class="material" href="files/colpotomy-cup-iterations.pdf">
+          <span class="material-type">PDF</span>
+          <span>Design iterations</span>
+        </a>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+    <article class="detail" id="panel-model">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-model" id="model-img1" checked>
+          <input type="radio" name="gal-model" id="model-img2">
+          <input type="radio" name="gal-model" id="model-img3">
+          <input type="radio" name="gal-model" id="model-img4">
+          <input type="radio" name="gal-model" id="model-img5">
+          <input type="radio" name="gal-model" id="model-img6">
+          <input type="radio" name="gal-model" id="model-img7">
+          <input type="radio" name="gal-model" id="model-img8">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/chronocontain-logo.png" alt="ChronoContain logo"><span class="slide-count">1 / 8</span></figure>
+              <figure class="slide"><img src="images/chronocontain-home.png" alt="Team wiki homepage"><span class="slide-count">2 / 8</span></figure>
+              <figure class="slide"><img src="images/model-mrna.png" alt="mRNA transcripts over time"><span class="slide-count">3 / 8</span></figure>
+              <figure class="slide"><img src="images/model-construct1.png" alt="Construct 1 predictions"><span class="slide-count">4 / 8</span></figure>
+              <figure class="slide"><img src="images/model-construct2.png" alt="Construct 2 predictions"><span class="slide-count">5 / 8</span></figure>
+              <figure class="slide"><img src="images/model-sens-rbs.png" alt="Sensitivity: holin vs antiholin RBS"><span class="slide-count">6 / 8</span></figure>
+              <figure class="slide"><img src="images/model-sens-iptg.png" alt="Sensitivity: ratio vs IPTG"><span class="slide-count">7 / 8</span></figure>
+              <figure class="slide"><img src="images/model-sens-hcrit.png" alt="Sensitivity: ratio vs lysis threshold"><span class="slide-count">8 / 8</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="model-img8" aria-label="Previous image">&lsaquo;</label><label for="model-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img1" aria-label="Previous image">&lsaquo;</label><label for="model-img3" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img2" aria-label="Previous image">&lsaquo;</label><label for="model-img4" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img3" aria-label="Previous image">&lsaquo;</label><label for="model-img5" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img4" aria-label="Previous image">&lsaquo;</label><label for="model-img6" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img5" aria-label="Previous image">&lsaquo;</label><label for="model-img7" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img6" aria-label="Previous image">&lsaquo;</label><label for="model-img8" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="model-img7" aria-label="Previous image">&lsaquo;</label><label for="model-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">ChronoContain- a time based kill switch for engineered organisms.</p>
+            <p class="slide-caption">The team wiki homepage, which I designed.</p>
+            <p class="slide-caption">Modeled mRNA transcripts per cell across four IPTG concentrations.</p>
+            <p class="slide-caption">Construct 1, a 1:1 holin-to-antiholin ratio: free holin, antiholin, and complex counts over time.</p>
+            <p class="slide-caption">Construct 2, a 1:0.3 ratio. Free holin climbs far higher but still plateaus below the lysis threshold.</p>
+            <p class="slide-caption">Sensitivity of lysis time to holin against antiholin RBS strength.</p>
+            <p class="slide-caption">Sensitivity to the holin-to-antiholin ratio against IPTG concentration.</p>
+            <p class="slide-caption">Sensitivity to the ratio against the holin critical count &mdash; the most influential parameter in the model.</p>
+          </div>
+          <div class="dots">
+            <label for="model-img1" aria-label="Image 1"></label>
+            <label for="model-img2" aria-label="Image 2"></label>
+            <label for="model-img3" aria-label="Image 3"></label>
+            <label for="model-img4" aria-label="Image 4"></label>
+            <label for="model-img5" aria-label="Image 5"></label>
+            <label for="model-img6" aria-label="Image 6"></label>
+            <label for="model-img7" aria-label="Image 7"></label>
+            <label for="model-img8" aria-label="Image 8"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>ChronoContain- a time based kill switch for engineered organisms.</h3>
+          <p>
+            ChronoContain is a time-based kill switch that gives engineered <em>E.&nbsp;coli</em> a
+            predictable lifespan, built as a biocontainment layer another researcher can drop into
+            their own circuit. Most kill switches lean on something outside the cell- an
+            environmental signal the cell has to detect, or a nutrient that has to be withheld.
+            Traditional bioontainment rests on a trigger that may never arrive or a dependency the environment can
+            quietly satisfy. 
+          </p>
+          <p>
+            ChronoContain carries the timer in the circuit itself. It expresses a
+            bacteriophage holin alongside its inhibitor, antiholin: holins accumulate in the cell
+            membrane and open pores once they pass a critical count, while antiholins bind them and
+            hold that count down. The ratio between the two sets how long accumulation takes, so the
+            lifespan is fixed before deployment by choosing ribosome binding site strengths and the
+            IPTG concentration that starts the countdown. Our team took silver at the iGEM Jamboree.
+          </p>
+          <p>
+            As modeling lead I built the model that makes the timer tunable, so a researcher can pick a
+            target lifespan without building and testing every ratio in the lab. It is a mechanistic,
+            deterministic system of first-order ODEs tracking mRNA, free holin, free antiholin, and the
+            holin&ndash;antiholin complex, with promoter activity written as a Hill function of IPTG and
+            mass-action kinetics governing complex formation; lysis is called the moment free holin
+            crosses its threshold.  When the model predicted no lysis for either construct we had
+            built, I ran sensitivity analyses scanning each input from 0.1&times; to 10&times; its base
+            value. Those bounded the theoretical working ranges to 125&ndash;500&nbsp;&micro;M IPTG and
+            holin-to-antiholin ratios of 1:0.05 to 1:1, put lysis times between 0.8 and 107 minutes,
+            and singled out the holin critical count &mdash; a parameter the literature puts anywhere
+            from 192 to 3000 molecules &mdash; as the dominant source of uncertainty.
+          </p>
+          <p>
+            As wiki lead I designed the team&rsquo;s homepage in HTML and CSS and made the design
+            decisions behind it; the team lead and I later collaborated to convert the site to
+            TypeScript and React, which let us build scroll-driven animations CSS alone could not do. I
+            also wrote the entire modeling page, pitching the explanation so a reader without a
+            modeling background could follow both the math and the biology. Separately, I animated the
+            team&rsquo;s promotional video &mdash; vector keyframe animation and original artwork built
+            in Keynote, cut in DaVinci Resolve, with the audio mixed in MixPad Studio.
+          </p>
+          <p class="cad-label">See the work</p>
+          <div class="cad-links">
+            <a href="https://2026.igem.wiki/virginia/model">Modeling page</a>
+            <a href="https://2026.igem.wiki/virginia/">Project homepage</a>
+            <a href="https://video.igem.org/w/a2rQiHrjKFVRHQLVNXANNd">Promotional video</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>MATLAB</li>
+            <li>ODE &amp; mechanistic deterministic modeling</li>
+            <li>Hill equations &amp; mass-action kinetics</li>
+            <li>Parameter sensitivity analysis</li>
+            <li>Literature research</li>
+            <li>HTML/CSS &amp; JavaScript</li>
+            <li>React &amp; TypeScript</li>
+            <li>Vector keyframe animation</li>
+            <li>Video &amp; audio editing</li>
+            <li>Technical writing</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+    <article class="detail" id="panel-clips">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-clips" id="clips-img1" checked>
+          <input type="radio" name="gal-clips" id="clips-img2">
+          <input type="radio" name="gal-clips" id="clips-img3">
+          <input type="radio" name="gal-clips" id="clips-img4">
+          <input type="radio" name="gal-clips" id="clips-img5">
+          <input type="radio" name="gal-clips" id="clips-img6">
+          <input type="radio" name="gal-clips" id="clips-img7">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/clips-final.png" alt="Four flyer corners held by one clip assembly"><span class="slide-count">1 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-open.png" alt="Clip hinge open"><span class="slide-count">2 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-build.png" alt="Build process"><span class="slide-count">3 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-base.png" alt="CAD of the clip base"><span class="slide-count">4 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-hinge.png" alt="CAD of the clip hinge"><span class="slide-count">5 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-hinge-cap.png" alt="CAD of the clip hinge cap"><span class="slide-count">6 / 7</span></figure>
+              <figure class="slide"><img src="images/clips-poster.png" alt="Community Board Clips poster"><span class="slide-count">7 / 7</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="clips-img7" aria-label="Previous image">&lsaquo;</label><label for="clips-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img1" aria-label="Previous image">&lsaquo;</label><label for="clips-img3" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img2" aria-label="Previous image">&lsaquo;</label><label for="clips-img4" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img3" aria-label="Previous image">&lsaquo;</label><label for="clips-img5" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img4" aria-label="Previous image">&lsaquo;</label><label for="clips-img6" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img5" aria-label="Previous image">&lsaquo;</label><label for="clips-img7" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="clips-img6" aria-label="Previous image">&lsaquo;</label><label for="clips-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">The finished fixture in use, holding one corner of four separate flyers.</p>
+            <p class="slide-caption">A clip with the hinge open, ready to take a corner of paper.</p>
+            <p class="slide-caption">Left: the layout sketch, four flyers meeting at each fixture. Right: the base with pilot holes drilled and magnets set.</p>
+            <p class="slide-caption">The base, with pockets for the magnets and the pegs that complete each hinge.</p>
+            <p class="slide-caption">The hinge arm, with its magnet pocket and mounting holes.</p>
+            <p class="slide-caption">The hinge cap, the part that presses down onto the paper.</p>
+            <p class="slide-caption">Project poster, with the build process and wind testing.</p>
+          </div>
+          <div class="dots">
+            <label for="clips-img1" aria-label="Image 1"></label>
+            <label for="clips-img2" aria-label="Image 2"></label>
+            <label for="clips-img3" aria-label="Image 3"></label>
+            <label for="clips-img4" aria-label="Image 4"></label>
+            <label for="clips-img5" aria-label="Image 5"></label>
+            <label for="clips-img6" aria-label="Image 6"></label>
+            <label for="clips-img7" aria-label="Image 7"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Community Board Clips</h3>
+          <p>
+            I kept noticing the same thing on grounds: flyers on the ground under every community
+            board. Student groups tape their posters up, the tape gives out, and the paper ends up as
+            litter with adhesive residue left behind on the board. Board space is limited, so posters would overlap and be unreadable on the community board and cleared off most
+            mornings anyway. Nobody was getting the visibility they taped up for.
+          </p>
+          <p>
+            I brought the problem to my team and proposed holding four corners at once in a square
+            layout, so one fixture carries four flyers and the board gets used deliberately instead of
+            by whoever tapes last. Youngchan and I designed the clips in CAD and built them: a
+            10&nbsp;cm square base with a hinged clip on each edge, built from three printed parts- a base, hinge, and hinge cap.
+            Each clip is locked shut by a pair of opposing
+            magnets, with nothing taller than the 3&nbsp;cm height limit we set. The clips are
+            tactile, so they can be worked in the dark or by someone with a visual impairment, and
+            they print cheap enough to replace. We wind-tested a single clip against a five-speed
+            fan; it held the paper through four of the five settings and only let go at the highest.
+          </p>
+          <p class="cad-label">Live CAD</p>
+          <div class="cad-links">
+            <a href="https://a360.co/48tu3sj">Clip base</a>
+            <a href="https://a360.co/4iuFOmJ ">Hinge</a>
+            <a href="https://a360.co/3MyFG9K">Hinge cap</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>CAD (Fusion 360)</li>
+            <li>Design iteration</li>
+            <li>3D printing</li>
+            <li>Engineering drawings & dimensioning</li>
+            <li>Material selection by strength</li>
+            <li>Problem definition &amp; user needs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="materials-label">Supporting materials</p>
+      <div class="materials">
+        <a class="material" href="files/board-clips-poster.pdf">
+          <span class="material-type">PDF</span>
+          <span>Project poster</span>
+        </a>
+        <a class="material" href="files/board-clips-iterations.pdf">
+          <span class="material-type">PDF</span>
+          <span>Design iterations</span>
+        </a>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+    <article class="detail" id="panel-fib">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-fib" id="fib-img1" checked>
+          <input type="radio" name="gal-fib" id="fib-img2">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/nb-fib-regression.png" alt="Depth vs % fibrotic pixels with linear fit"><span class="slide-count">1 / 2</span></figure>
+              <figure class="slide"><img src="images/nb-fib-interp.png" alt="Interpolated fibrosis at a user-specified depth"><span class="slide-count">2 / 2</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="fib-img2" aria-label="Previous image">&lsaquo;</label><label for="fib-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="fib-img1" aria-label="Previous image">&lsaquo;</label><label for="fib-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">Fibrosis against depth across six slices, with the linear fit: slope 0.0006, R&sup2; 0.77.</p>
+            <p class="slide-caption">The same points, with the interpolated prediction for a user-entered depth marked in red.</p>
+          </div>
+          <div class="dots">
+            <label for="fib-img1" aria-label="Image 1"></label>
+            <label for="fib-img2" aria-label="Image 2"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+           <div class="detail-head">
+          <h3>Predicting Lung Fibrosis at Biopsy Depth</h3>
+          <p>
+            A lung biopsy for idiopathic pulmonary fibrosis is the definitive diagnostic, but fibrosis
+            does not scar the lung evenly, so how deep the needle goes changes what comes back. If you
+            want to design a biopsy device around that, you first need to know whether fibrosis extent
+            varies predictably with depth. Our dataset was 78 immunostained slices through a
+            bleomycin-injured mouse lung, where white marks fibrotic lesion and black marks healthy
+            tissue.
+          </p>
+          <p>
+            The image-analysis pipeline: threshold each slice in OpenCV, count white against
+            black pixels to get a fibrosis percentage per slice, write the results out to CSV, and
+            interpolate so a user can enter any depth and get a predicted fibrosis extent back. Across
+            six slices spanning 45 to 10,000&nbsp;&micro;m, the linear regression came out at
+            y&nbsp;=&nbsp;0.0006x&nbsp;+&nbsp;0.52 with R&sup2;&nbsp;=&nbsp;0.77 &mdash; fibrosis rises
+            with depth. I built the figures used to read that result.
+          </p>
+          <p>
+            The honest caveats sit in the data rather than the code. Blood vessels threshold as white
+            along with fibrotic tissue, inflating the count in a way that would need a separate
+            segmentation step to remove; six slices is a thin sample of a 78-image stack; and
+            bleomycin-induced injury in a mouse is by definition not idiopathic disease, so the model
+            describes this preparation rather than IPF in a patient.
+          </p>
+          <p class="cad-label">Code</p>
+          <div class="cad-links">
+            <a href="TODO-FIB-NOTEBOOK-LINK">Jupyter notebook</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>Python</li>
+            <li>OpenCV</li>
+            <li>NumPy</li>
+            <li>pandas</li>
+            <li>Matplotlib</li>
+            <li>SciPy interpolation</li>
+            <li>scikit-learn regression</li>
+            <li>Image analysis</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+
+    <article class="detail" id="panel-dem">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-dem" id="dem-img1" checked>
+          <input type="radio" name="gal-dem" id="dem-img2">
+          <input type="radio" name="gal-dem" id="dem-img3">
+          <input type="radio" name="gal-dem" id="dem-img4">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/nb-dem-onset-progression.png" alt="Age of symptom onset vs progression duration"><span class="slide-count">1 / 4</span></figure>
+              <figure class="slide"><img src="images/nb-dem-sex.png" alt="Progression duration by sex"><span class="slide-count">2 / 4</span></figure>
+              <figure class="slide"><img src="images/nb-dem-onset-casi.png" alt="Age of symptom onset vs CASI score"><span class="slide-count">3 / 4</span></figure>
+              <figure class="slide"><img src="images/nb-dem-duration-casi.png" alt="Progression duration vs CASI score"><span class="slide-count">4 / 4</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="dem-img4" aria-label="Previous image">&lsaquo;</label><label for="dem-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="dem-img1" aria-label="Previous image">&lsaquo;</label><label for="dem-img3" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="dem-img2" aria-label="Previous image">&lsaquo;</label><label for="dem-img4" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="dem-img3" aria-label="Previous image">&lsaquo;</label><label for="dem-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">Age of symptom onset against progression duration: slope &minus;0.21, R&sup2; 0.33. Later onset tracks with a shorter course.</p>
+            <p class="slide-caption">Mean progression duration split by sex, with standard-deviation error bars.</p>
+            <p class="slide-caption">Onset age against CASI score at death: R&sup2; 0.05, essentially no relationship.</p>
+            <p class="slide-caption">Progression duration against CASI score at death: R&sup2; 0.02, no relationship.</p>
+          </div>
+          <div class="dots">
+            <label for="dem-img1" aria-label="Image 1"></label>
+            <label for="dem-img2" aria-label="Image 2"></label>
+            <label for="dem-img3" aria-label="Image 3"></label>
+            <label for="dem-img4" aria-label="Image 4"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Age and Sex in Dementia Progression</h3>
+          <p>
+            Dementia incidence rises with age, but that says nothing about how fast the disease moves
+            once it starts. Using a dataset of 84 brain donors from the Allen Institute and University
+            of Washington study &mdash; 33 male, 51 female, mean age at death 88 &mdash; we asked
+            whether the age symptoms begin, or a patient&rsquo;s sex, relates to how long the disease
+            runs before death. I wrote the analysis code: a Patient class that merges two CSVs of
+            clinical and biomarker data into one record per donor, a configurable filter for pulling
+            out subsets while discarding the incomplete fields that made the raw data hard to work
+            with, and a derived progression metric from age at death minus age at diagnosis. Later onset tracks with a shorter course
+            (R&sup2;&nbsp;=&nbsp;0.33, a low-to-moderate relationship), while CASI score at death showed
+            essentially no relationship with either onset age or duration.
+          </p>
+          <p class="cad-label">Code</p>
+          <div class="cad-links">
+            <a href="TODO-DEM-NOTEBOOK-LINK">Jupyter notebook</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>Python</li>
+            <li>Object-oriented design</li>
+            <li>pandas</li>
+            <li>NumPy</li>
+            <li>Matplotlib</li>
+            <li>SciPy stats</li>
+            <li>scikit-learn regression</li>
+            <li>Data cleaning</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+
+    <article class="detail" id="panel-apo">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-apo" id="apo-img1" checked>
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/nb-apo-pca.png" alt="PCA of lung tumors colored by apoptosis score"><span class="slide-count">1 / 1</span></figure>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">Lung tumors in principal-component space, colored by apoptosis score. The two groups k-means separates are visible along PC1.</p>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Apoptosis Evasion in Lung Cancer</h3>
+          <p>
+            Tumors survive by disabling the cell&rsquo;s self-destruct program, so we asked whether how
+            loudly a lung tumor expresses its apoptosis machinery says anything about how the patient
+            does. Working from TCGA LUAD and LUSC RNA-seq data reprocessed in GSE62944, The
+            pipeline: match the expression matrix to clinical metadata by TCGA barcode, derive survival
+            time and event from whichever columns the metadata carried, z-score a curated apoptosis
+            gene panel into a composite apoptosis score per tumor, then reduce with PCA and cluster with
+            k-means. I chose k by held-out silhouette across a train/test split rather than on the
+            training data, which selected two clusters, and checked the partition held across ten random
+            restarts. A Cox proportional hazards fit put higher apoptosis-gene expression with worse
+            survival &mdash; hazard ratio 1.44, concordance 0.63 &mdash; which likely reflects
+            tumors under oncogenic stress whose apoptosis is being overridden rather than working.
+          </p>
+          <p class="cad-label">Code</p>
+          <div class="cad-links">
+            <a href="TODO-APO-NOTEBOOK-LINK">Jupyter notebook</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>Python</li>
+            <li>pandas</li>
+            <li>NumPy</li>
+            <li>scikit-learn (PCA, k-means)</li>
+            <li>lifelines (Cox PH)</li>
+            <li>Survival analysis</li>
+            <li>Model validation</li>
+            <li>Matplotlib</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+
+    <article class="detail" id="panel-flu">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-flu" id="flu-img1" checked>
+          <input type="radio" name="gal-flu" id="flu-img2">
+          <input type="radio" name="gal-flu" id="flu-img3">
+          <input type="radio" name="gal-flu" id="flu-img4">
+          <input type="radio" name="gal-flu" id="flu-img5">
+          <input type="radio" name="gal-flu" id="flu-img6">
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/nb-flu-infectious.png" alt="Estimated infectious population over time"><span class="slide-count">1 / 6</span></figure>
+              <figure class="slide"><img src="images/nb-flu-fullfit.png" alt="SIR fit to the full dataset"><span class="slide-count">2 / 6</span></figure>
+              <figure class="slide"><img src="images/nb-flu-secondhalf.png" alt="SIR fit to the second half"><span class="slide-count">3 / 6</span></figure>
+              <figure class="slide"><img src="images/nb-flu-forward.png" alt="First-half fit predicted forward"><span class="slide-count">4 / 6</span></figure>
+              <figure class="slide"><img src="images/nb-flu-rk45.png" alt="Euler vs RK45 forward predictions"><span class="slide-count">5 / 6</span></figure>
+              <figure class="slide"><img src="images/nb-flu-seir.png" alt="SIR vs SEIR forward predictions"><span class="slide-count">6 / 6</span></figure>
+            </div>
+            <div class="arrows">
+              <span class="arrowset"><label for="flu-img6" aria-label="Previous image">&lsaquo;</label><label for="flu-img2" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="flu-img1" aria-label="Previous image">&lsaquo;</label><label for="flu-img3" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="flu-img2" aria-label="Previous image">&lsaquo;</label><label for="flu-img4" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="flu-img3" aria-label="Previous image">&lsaquo;</label><label for="flu-img5" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="flu-img4" aria-label="Previous image">&lsaquo;</label><label for="flu-img6" aria-label="Next image">&rsaquo;</label></span>
+              <span class="arrowset"><label for="flu-img5" aria-label="Previous image">&lsaquo;</label><label for="flu-img1" aria-label="Next image">&rsaquo;</label></span>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">Cumulative confirmed cases converted into an estimated infectious population across the Mexican outbreak.</p>
+            <p class="slide-caption">Least-squares Euler fit over the whole series.</p>
+            <p class="slide-caption">Refit on the second half of the outbreak, where the model tracks the observed curve closely.</p>
+            <p class="slide-caption">Parameters fit on the first half only, projected across the split to test early-epidemic forecasting.</p>
+            <p class="slide-caption">The same forward test under Euler and an RK45 solver, isolating how much the integration scheme moves the estimates.</p>
+            <p class="slide-caption">Adding an exposed compartment and comparing forward predictions against the SIR runs.</p>
+          </div>
+          <div class="dots">
+            <label for="flu-img1" aria-label="Image 1"></label>
+            <label for="flu-img2" aria-label="Image 2"></label>
+            <label for="flu-img3" aria-label="Image 3"></label>
+            <label for="flu-img4" aria-label="Image 4"></label>
+            <label for="flu-img5" aria-label="Image 5"></label>
+            <label for="flu-img6" aria-label="Image 6"></label>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Modeling the 2009 H1N1 Outbreak in Mexico</h3>
+          <p>
+            The 2009 H1N1 pandemic began with clusters of severe respiratory illness in Mexico City,
+            Oaxaca and San Luis Potos&iacute;, and Mexico recorded more than 70,000 confirmed infections
+            over the year. We took the outbreak&rsquo;s reported case series from Kaggle and asked how
+            well the standard SIR compartmental model reproduces it, and what transmission parameters
+            fall out. I wrote the modeling code: convert cumulative confirmed cases into estimated
+            susceptible, infectious and recovered counts, implement the SIR equations with Euler
+            integration, and fit the transmission and recovery rates by least-squares minimization of
+            the sum of squared error. To test whether early-epidemic data can forecast what follows, I
+            refit on the first half alone and projected forward across the split, then repeated the
+            comparison with an RK45 solver and with an SEIR variant to separate what the model assumes
+            from what the numerical method contributes.
+          </p>
+          <p class="cad-label">Code</p>
+          <div class="cad-links">
+            <a href="TODO-FLU-NOTEBOOK-LINK">Jupyter notebook</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>Python</li>
+            <li>SciPy (solve_ivp, minimize)</li>
+            <li>NumPy</li>
+            <li>pandas</li>
+            <li>Matplotlib</li>
+            <li>Compartmental modeling</li>
+            <li>Numerical integration</li>
+            <li>Least-squares fitting</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+
+    <article class="detail" id="panel-pluto">
+      <label class="detail-backdrop" for="detail-none" aria-label="Close"></label>
+      <div class="detail-dialog">
+        <label class="detail-x" for="detail-none" aria-label="Close">&times;</label>
+      <div class="detail-top">
+        <div class="gallery">
+          <input type="radio" name="gal-pluto" id="pluto-img1" checked>
+          <div class="gallery-frame">
+            <div class="slides">
+              <figure class="slide"><img src="images/pluto-homepage.png" alt="Pluto's Builds website"><span class="slide-count">1 / 1</span></figure>
+            </div>
+          </div>
+          <div class="captions">
+            <p class="slide-caption">TODO: caption.</p>
+          </div>
+        </div>
+        <div class="detail-head">
+          <h3>Pluto&rsquo;s Builds</h3>
+          <p>
+            Pluto&rsquo;s Builds is the home I built for my electronics work, where each
+            handheld device I design gets written up in enough detail that someone else could
+            recreate it. My mission is to make the enhance the experience of writing using simpler and encrypted entry devices, eventually leading into decoding imagined speech as a developed form of understanding the human experience.
+            I designed and coded the whole site from scratch in pure HTML and CSS. 
+            The styling is deliberately old-web, and the identity is a betta fish and the planet Pluto (a twist on frutigier aero), which gives the site its name and runs
+            through the visual design. 
+          </p>
+          <p> I published this site very recently on December 21st, and I aim to publish five writerdeck builds fully documented throughout the next couple weeks. Stay tuned!
+          <p class="cad-label">Visit</p>
+          <div class="cad-links">
+            <a href="https://plutosbuilds.com">Pluto&rsquo;s Builds</a>
+          </div>
+          <p class="skills-label">Skills</p>
+          <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Visual design</li>
+            <li>Site layout</li>
+            <li>Hand-coded front end</li>
+          </ul>
+        </div>
+      </div>
+      <label class="detail-close" for="detail-none">Close</label>
+      </div>
+    </article>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Lakshya Raman</span>
+   <span>
+      <a href="https://github.com/Lakshya-Raman">GitHub</a> &middot;
+      <a href="https://www.linkedin.com/in/lakshya-r-9b5475254/">LinkedIn</a> &middot;
+      <a href="mailto:rlakshya027@gmail.com">Email</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
